@@ -1,0 +1,16 @@
+# Web
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+
+# Config / visualization
+python-dotenv>=1.0
+plotly>=5.24
+
+# Audio + model (pyannote.audio 4.x is required for community-1).
+# pyannote.audio pins a compatible torch/torchaudio pair; on Windows the
+# default PyPI wheels are CPU-only, so no CUDA GPU is needed.
+numpy>=1.26
+torch
+torchaudio
+pyannote.audio>=4.0.0,<5.0
